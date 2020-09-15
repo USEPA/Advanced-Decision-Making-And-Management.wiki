@@ -6,18 +6,18 @@
 
 ## Prerequisites
 
-Install VS Code https://code.visualstudio.com/insiders/
+### Install VS Code https://code.visualstudio.com/insiders/
 
-Installed mysql on developer machine.
-Created dyoung11 user for mysql.
-Created empty database "adam".
+1. Installed mysql on developer machine.
+2. Created dyoung11 user for mysql.
+3. Created empty database "adam".
 
-Edit settings.py:
-ALLOWED_HOSTS = ['127.0.0.1', 'localhost']
-DATABASES:
-    'USER': 'dyoung11',
-    'PASSWORD': 'Evelynj1!',
-    'HOST': 'localhost', #/opt/bitnami/mysql/tmp/mysql.sock
+### Edit settings.py:
+* ALLOWED_HOSTS = ['127.0.0.1', 'localhost']
+* DATABASES:
+  * 'USER': 'dyoung11',
+  * 'PASSWORD': 'do not show',
+  * 'HOST': 'localhost', #/opt/bitnami/mysql/tmp/mysql.sock
 
-pip install -r requirements.txt
-python manage.py migrate
+* pip install -r requirements.txt
+* python manage.py migrate
