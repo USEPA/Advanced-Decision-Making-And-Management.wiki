@@ -1,4 +1,4 @@
-## Please refer to the User Manual (UM) and SOPs
+# Please refer to the User Manual (UM) and SOPs
 
 [Software Configuration Management (SCM)]() SOP for more information.
 
