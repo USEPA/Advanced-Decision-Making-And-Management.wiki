@@ -17,5 +17,7 @@
 ### Contractor Software Development Support
 
 UNIVERSITY of WISCONSIN–MADISON.
-* yhu267 (Gerardo... need his/her contact name and information).
-
+* Yicheng Hu yhu267@wisc.edu
+> GitHub username:yhu267, product co-developer
+* Dr. Victor M. Zavala zavalatejeda@wisc.edu
+> University Supervisor/PI
