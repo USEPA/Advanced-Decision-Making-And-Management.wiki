@@ -11,7 +11,7 @@
 * Dr. Gerardo Ruiz-Mercado
 > The product Lead, designer, and developer for this Project. ruiz-mercado.gerardo@epa.gov.
 * Dr. Daniel Young
-* The software configuration management (SCM) QA/QC POC. young.daniel@epa.gov.
+> The software configuration management (SCM) QA/QC POC. young.daniel@epa.gov.
 
 
 ### Contractor Software Development Support
