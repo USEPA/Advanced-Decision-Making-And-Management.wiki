@@ -1,7 +1,3 @@
-# Installation Instructions for Developers
-
-## Local Installation
-
 ## Please refer to the User Manual (UM) and SOPs
 
 [Software Configuration Management (SCM)]() SOP for more information.
