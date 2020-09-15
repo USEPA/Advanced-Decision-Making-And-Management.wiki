@@ -16,7 +16,7 @@
 * ALLOWED_HOSTS = ['127.0.0.1', 'localhost']
 * DATABASES:
   * 'USER': 'dyoung11',
-  * 'PASSWORD': 'Evelynj1!',
+  * 'PASSWORD': '*****',
   * 'HOST': 'localhost', #/opt/bitnami/mysql/tmp/mysql.sock
 
 * pip install -r requirements.txt
