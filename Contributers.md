@@ -2,8 +2,8 @@
 
 ## Dr. Michael Gonzalez, Branch Chief
 
-[US EPA -- Environmental Decision Analytics Branch (EDAB).](https://www.epa.gov/aboutepa/about-land-remediation-technology-division)  
-Provides management support and oversight to the [Land Remediation & Technology Division (LRTD)](https://www.epa.gov/aboutepa/about-land-remediation-technology-division) software projects maintained in EPA GitHub. gonzalez.michael@epa.gov
+> [US EPA -- Environmental Decision Analytics Branch (EDAB).](https://www.epa.gov/aboutepa/about-land-remediation-technology-division)  
+> Provides management support and oversight to the [Land Remediation & Technology Division (LRTD)](https://www.epa.gov/aboutepa/about-land-remediation-technology-division) software projects maintained in EPA GitHub. gonzalez.michael@epa.gov
 
 ## US EPA Web Tool Design & Development Team
 
