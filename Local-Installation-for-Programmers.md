@@ -8,8 +8,8 @@
 
 ### Install VS Code https://code.visualstudio.com/insiders/
 
-1. Installed mysql on developer machine.
-2. Created dyoung11 user for mysql.
+1. Install PostgreSQL on developer machine. (mysql not approved dbase)
+2. Created dyoung11 user for postgres.
 3. Created empty database "adam".
 
 ### Edit settings.py:
